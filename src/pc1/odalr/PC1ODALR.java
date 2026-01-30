@@ -9,7 +9,10 @@ public class PC1ODALR {
         System.out.println(iniciando);
         System.out.println(en crear);
         System.out.println(repositorio );
-        System.out.println(usando GIT); git 
+        System.out.println(usando GIT);
+        System.out.println(por medio de);
+        System.out.println(la consola de);
+        System.out.println(git bush);
     }
     
 }
